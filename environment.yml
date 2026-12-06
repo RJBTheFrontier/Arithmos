@@ -1,8 +1,8 @@
 name: arithmos
-
 channels:
   - conda-forge
-
 dependencies:
   - python=3.12
   - pip
+  - pytest
+prefix: /home/rjb/miniforge3/envs/arithmos
