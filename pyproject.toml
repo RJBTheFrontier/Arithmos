@@ -13,3 +13,7 @@ package-dir = {"" = "src"}
 
 [tool.setuptools.packages.find]
 where = ["src"] 
+
+# In pyproject.toml
+[tool.ruff.lint]
+ignore = ["UP045"] # Add the rule codes you want to dismiss
