@@ -1,4 +1,4 @@
-from arithmos.lexer import Lexer
+from src.arithmos.lexer import Lexer
 
 
 def test_current_char():
